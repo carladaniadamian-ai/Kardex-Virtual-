@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kardex Virtual</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/portada.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-left">
+        <h1 class="title">Kardex Virtual</h1>
+        <p class="subtitle">Gestión académica moderna para estudiantes, profesores y administración.</p>
+
+        <ul class="features">
+          <li>Perfiles por rol: Estudiante, Profesor y Administrador</li>
+          <li>Notas por áreas: SER, SABER, HACER, DECIDIR y AUTOEVALUACIÓN</li>
+          <li>Trimestres con promedio por área y nota final</li>
+          <li>Consolidado anual por materia y estudiante</li>
+          <li>Gestión de usuarios, cursos y materias desde Administración</li>
+          <li>Acceso para padres con CI + PIN (solo lectura)</li>
+        </ul>
+
+        <a href="html/login.html" class="btn-primary">Ingresar al sistema</a>
+      </div>
+
+      <div class="hero-right">
+        <!-- Logo grande al lado derecho -->
+        <div class="logo-card">
+          <img src="assets/logo.png" alt="Logo de la Unidad Educativa" class="logo-hero-big" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span id="year"></span> Kardex Virtual</span>
+      <span class="dot">•</span>
+      <span>Unidad Educativa Luis Espinal Camps — Fé y Alegría (Turno Tarde)</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
